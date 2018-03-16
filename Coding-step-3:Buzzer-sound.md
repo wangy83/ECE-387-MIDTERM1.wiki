@@ -1,5 +1,7 @@
-void soundAlarm(int c) { 
-for (x=0 ; x<c; x++) {           //This controls the number of times it sounds**
+****************//This controls the number of times it sounds**************.
+
+``void soundAlarm(int c) { 
+for (x=0 ; x<c; x++) {           
 
 tone(buzzerPin, 1000, 1000); // High tone (pin, the tone, how long)
 
