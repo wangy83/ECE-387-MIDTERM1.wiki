@@ -1,1 +1,1 @@
-                                           Welcome to the ECE-387-MIDTERM1 wiki!
+                                  Welcome to the ECE-387-MIDTERM1 wiki!
