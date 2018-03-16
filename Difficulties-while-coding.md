@@ -1,0 +1,3 @@
+*******Took me a while to figure out the input and output,when I tested the sensor,it will sometimes not working from back and forth,and it works when I touched the ping 12 input,which is weird.
+
+*******I tried to use the LCD screen,which when the red light is detected,then the LCD screen will appear custom words,but the coding didn't go through,when I added the LCD screen code,the light will randomly blink.
